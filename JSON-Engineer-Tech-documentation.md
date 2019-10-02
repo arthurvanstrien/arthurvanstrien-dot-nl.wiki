@@ -2,7 +2,7 @@ This page is currently under construction.
 
 ## Engineer-Tech Page
 
-This page has multiple subpages and displays content about engineering and technology as in the broadest way possible.
+This page has multiple subpages and displays content about engineering and technology in the broadest way possible.
 
 
 ## JSON Fields documentation:
