@@ -39,7 +39,8 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
 ### JSON examples for the standard content structure:
 
 * div-parent:
-`{
+```json
+{
    "type":"div-parent",
    "class":"optional: name of the class used to style this element here",
    "onClick":"optional: call to the function that is called when the element is clicked here",
@@ -48,7 +49,8 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
          "This is an array of content objects. ADD standard content structure objects here."
       }
    ]
-}`  
+}
+`  
   
 * span-parent:
 `{
