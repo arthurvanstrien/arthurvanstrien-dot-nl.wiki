@@ -7,7 +7,7 @@ This page displays a selection of pictures photographed by me that I am proud of
 
 * tabTitle: the text that is displayed in the browser bar.
 * title: the page title that is displayed below the menu.
-* content: an array of content objects, for the objects that can be used see the common JSON explanation page.
+* content: an array of content objects, more information about the objects that can be used see the common JSON structure page on this wiki.
 
 
 ## Raw JSON example:
