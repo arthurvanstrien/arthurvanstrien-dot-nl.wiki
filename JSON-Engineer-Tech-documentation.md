@@ -18,6 +18,7 @@ This page has multiple subpages and displays content about engineering and techn
 
 ## Raw JSON example:
 
+```json
 {
 	"tabTitle": {
 		"nl": "Informatica & Techniek",
@@ -37,3 +38,4 @@ This page has multiple subpages and displays content about engineering and techn
 		}
 	]
 }
+```
