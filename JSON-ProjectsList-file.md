@@ -5,7 +5,7 @@ This JSON file is not coupled to a page but contains the project data that is us
 
 ## JSON Fields documentation:
 
-*fields: an array of field-data where the HTML element is already present in the document. The array contains the following field-data:
+* fields: an array of field-data where the HTML element is already present in the document. The array contains the following field-data:
 * - lang_projectsMenu-overview: Title from the project specification list.
 * - lang_projectsMenu-year: Element from the project specification list, contains the translations for the list entry: year.
 * - lang_projectsMenu-category: Element from the project specification list, contains the translations for the list entry: category.
@@ -16,7 +16,7 @@ This JSON file is not coupled to a page but contains the project data that is us
 * - lang_projectsMenu-process-framework: Element from the project specification list, contains the translations for the list entry: Process Framework.
 * - lang_projectsMenu-build-by: Element from the project specification list, contains the translations for the list entry: Build By.
 
-*projects: an array of objects where every object is a project. The fields for the projects array and the project object contain the following data:
+* projects: an array of objects where every object is a project. The fields for the projects array and the project object contain the following data:
 * - projectId: The ID from the project generated with the project ID generator.
 * - title: The title of the project in multiple languages.
 * - year: The year that the project was made, should only contain the four digit number for the year.
