@@ -50,10 +50,11 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
       }
    ]
 }
-`  
+```  
   
 * span-parent:
-`{
+```json
+{
 	"type": "span-parent",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
@@ -63,69 +64,84 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
 			ADD standard content structure objects here.
 		}
 	]
-}`
+}
+```
 
 * div:
-`{
+```json
+{
 	"type": "div",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"nl": "Wat tekst in het Nederlands.",
 	"en": "Some text in English."
-}`
+}
+```
 
 * span:
-`{
+```json
+{
 	"type": "span",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"nl": "Wat tekst in het Nederlands.",
 	"en": "Some text in English."
-}`
+}
+```
 
 * paragraph:
-`{
+```json
+{
 	"type": "paragraph",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"nl": "Wat tekst in het Nederlands.",
 	"en": "Some text in English."
-}`
+}
+```
 
 * image:
-`{
+```json
+{
 	"type": "paragraph",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"path": "Path to image"
-}`
+}
+```
 
 * header1:
-`{
+```json
+{
 	"type": "header1",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"nl": "Titel",
 	"en": "Title"
-}`
+}
+```
 
 * header2:
-`{
+```json
+{
 	"type": "header2",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"nl": "Titel",
 	"en": "Title"
-}`
+}
+```
 
 * header3:
-`{
+```json
+{
 	"type": "header3",
 	"class": "optional: name of the class used to style this element here",
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"nl": "Titel",
 	"en": "Title"
-}`
+}
+```
 
 
 ## JSON Field structure:
@@ -134,13 +150,15 @@ The JSON fields array has objects with a name field and fields with the data whe
 
 Example of the fields array with an field object:
 
-`"fields": [
+```json
+"fields": [
 	{
 		"name": "lang_paragraph-1",
 		"nl": "wat data in het Nederlands",
 		"en": "some data in English"
 	}	
-]`
+]
+```
 
 The data from the object above will be placed inside an HTML element with the id: 'lang_paragraph-1'.
 
