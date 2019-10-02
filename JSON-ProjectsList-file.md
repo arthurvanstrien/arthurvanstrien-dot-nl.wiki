@@ -28,7 +28,8 @@ This JSON file is not coupled to a page but contains the project data that is us
 * - processFramework: The process framework used to develop the project. In multiple languages.
 * - builtBy: A short single sentence that tells who build the project. In multiple languages.
 * - content: An array of content objects that are rendered in on the page. For more information about the standard content rendering system, see the default JSON structure page on this wiki.
-* - pictures: a list of pictures used for display on the projects page so users can see in a short visual way where the project is about.
+
+* pictures: a list of pictures used for display on the projects page so users can see in a short visual way where the project is about.
 
 
 
