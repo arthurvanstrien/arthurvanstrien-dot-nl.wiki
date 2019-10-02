@@ -60,8 +60,7 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
 	"onClick": "optional: call to the function that is called when the element is clicked here",
 	"content": [
 		{
-			This is an array of content objects.
-			ADD standard content structure objects here.
+			"This is an array of content objects. ADD standard content structure objects here."
 		}
 	]
 }
