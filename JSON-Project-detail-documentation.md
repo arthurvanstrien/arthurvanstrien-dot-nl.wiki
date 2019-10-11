@@ -11,7 +11,7 @@ This page displays information about a single project.
 This JSON file doesn't have more fields. The other data that is displayed on this page come from the projectsList.json file. See the documentation from that file for more information.
 
 
-## Raw JSON example:
+### Raw JSON example:
 
 ```json
 {
