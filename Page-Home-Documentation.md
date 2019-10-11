@@ -15,7 +15,7 @@ This page has no custom javascript functions or files.
 * fields: An array of field objects, the field objects contain content data for HTML elements already present in the HTML file of the home page. For more information about the field array, see the common JSON explanation page.
 
 
-## Raw JSON example:
+### Raw JSON example:
 
 ```json
 {
