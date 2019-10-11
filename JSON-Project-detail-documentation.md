@@ -30,15 +30,15 @@ This page has a Javascript file: project-detail.js. It contains the following fu
 * Short description: gets the JSON file with the list of projects from the server and the project ID from the URL. Calls a common function to display the field data. Also gives the common function the name of a function to call when done.
 * Special: displays an error message when the additional parameter, containing the project ID, is not present in the URL.
 
-**Parameters**
-This function has no parameters.
+**Parameters:**
+* This function has no parameters.
 
 ### displayProjectDetail (langFile, projectId, project)
 * Type: public.
 * Short description: Displays the data from a project.
 * Special: If the project object is not given, a function is called to get the project object from the langFile.
 
-**Parameters**
+**Parameters:**
 * langFile: (Required) A JSON language file that contains the list of projects.
 * projectId: (Required) The ID of the project that needs to be displayed.
 * project: (Optional) An object that contains the project data, if provided a function that searches for the project in the list of projects does not have to be called.
@@ -48,7 +48,7 @@ This function has no parameters.
 * Short description; this function changes the language on the project-detail page that is custom and could not be handled by the common change language function.
 * Special: this function is set in a variable under the page settings in the common JS file and called from the change language function.
 
-**Parameters**
+**Parameters:**
 * langFile: A language file that contains the projects list.
 
 
