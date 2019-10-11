@@ -3,6 +3,11 @@
 This page displays a selection of pictures photographed by me that I am proud of.
 
 
+## Custom Javascript documentation:
+
+This page has no custom javascript functions or files.
+
+
 ## JSON Fields documentation:
 
 * tabTitle: the text that is displayed in the browser bar.
