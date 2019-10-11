@@ -15,7 +15,7 @@ This page has no custom javascript functions or files.
 * content: an array of content objects, more information about the objects that can be used see the common JSON structure page on this wiki.
 
 
-## Raw JSON example:
+### Raw JSON example:
 
 ```json
 {
