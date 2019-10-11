@@ -3,7 +3,7 @@
 This page is the starting place of the website. It has an introduction and menu items to guide visitors to other places of the website.
 
 
-## Custom javascript documentation:
+## Custom Javascript documentation:
 
 This page has no custom javascript functions or files.
 
