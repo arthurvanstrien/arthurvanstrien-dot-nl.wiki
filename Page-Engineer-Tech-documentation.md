@@ -4,6 +4,10 @@ This page is currently under construction.
 
 This page has multiple subpages and displays content about engineering and technology in the broadest way possible.
 
+## Custom Javascript documentation:
+
+This page has no custom javascript functions. There is a file but this is still under construction.
+
 
 ## JSON Fields documentation:
 
@@ -12,7 +16,7 @@ This page has multiple subpages and displays content about engineering and techn
 * content: an array of content objects, more information about the objects that can be used see the common JSON structure page on this wiki.
 
 
-## Raw JSON example:
+### Raw JSON example:
 
 ```json
 {
