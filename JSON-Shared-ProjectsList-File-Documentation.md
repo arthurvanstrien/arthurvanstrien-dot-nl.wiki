@@ -8,6 +8,7 @@ This JSON file is not coupled to a page but contains the project data that is us
 * fields: an array of field-data where the HTML element is already present in the document. The array contains the following field-data:
 * - lang_projectsMenu-overview: Title from the project specification list.
 * - lang_projectsMenu-year: Element from the project specification list, contains the translations for the list entry: year.
+* - lang_projecstMenu-version: Element from the project specification list, contains the translations fro the list entry: version.
 * - lang_projectsMenu-category: Element from the project specification list, contains the translations for the list entry: category.
 * - lang_projectsMenu-programming-languages: Element from the project specification list, contains the translations for the list entry: Programming Languages.
 * - lang_projectsMenu-used-tools: Element from the project specification list, contains the translations for the list entry: Used Tools.
@@ -20,6 +21,7 @@ This JSON file is not coupled to a page but contains the project data that is us
 * - projectId: The ID from the project generated with the project ID generator.
 * - title: The title of the project in multiple languages.
 * - year: The year that the project was made, should only contain the four digit number for the year.
+* - version: The version of the project. For Example: 1.0.
 * - category: The category the project belongs in, in multiple languages. Categories can be: website, app, iot, repair, diy-project, other.
 * - programmingLanguages: The programming languages used to build the project with. Just the names, therefore not in multiple languages.
 * - usedTools: The tools used to build the project with. Just the names, therefore not in multiple languages.
@@ -47,6 +49,11 @@ This JSON file is not coupled to a page but contains the project data that is us
 			"name": "lang_projectsMenu-year",
 			"nl": "Jaar:",
 			"en": "Year:"
+		},
+		{
+			"name": "lang_projectsMenu-version",
+			"nl": "Versie:",
+			"en": "Version:"
 		},
 		{
 			"name": "lang_projectsMenu-category",
@@ -93,6 +100,7 @@ This JSON file is not coupled to a page but contains the project data that is us
 				"en": "Name of the project in English."
 			},
 			"year": "2019",
+			"version": "1.0",
 			"category": 
 			{
 				"nl": "De categorie waar het project in behoort.",
