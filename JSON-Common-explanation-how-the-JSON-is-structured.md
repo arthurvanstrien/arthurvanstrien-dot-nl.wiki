@@ -157,7 +157,6 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
 ```
 
 * table:
-Below is an example of a table with actual data. The rowHeaders and rowData arrays can be extended with more objects making the table bigger with more data.
 ```json
 {
 	"type": "table",
@@ -198,6 +197,7 @@ Below is an example of a table with actual data. The rowHeaders and rowData arra
 	]
 }
 ```
+The example above is a table with actual data. The rowHeaders and rowData arrays can be extended with more objects making the table bigger with more data. In this case, the data are my contact details and when the example rowHeader data would be left blank, the contact details would make a clean appearance. This makes a good example that the table can be used for more than just presenting data from excel sheets.
 
 * youtubeVideo:
 ```json
