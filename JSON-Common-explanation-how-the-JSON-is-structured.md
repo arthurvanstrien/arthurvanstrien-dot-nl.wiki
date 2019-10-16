@@ -35,6 +35,9 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
 * header1: the value from this element will be wrapped in h1 tags. This element must contain their value in multiple languages.
 * header2: the value from this element will be wrapped in h2 tags. This element must contain their value in multiple languages.
 * header3: the value from this element will be wrapped in h3 tags. This element must contain their value in multiple languages.
+* listItem: the value from this item will be wrapped in p tags. It displays differently from a normal paragraph because it visually more indented, making it appear as a minimalistic list item.
+* table: the value from this item will be put in table elements. This item can be used to make data comparison sheets. But when the header data is kept empty this element is also very suitable for displaying a small list like contact information.
+* youtubeVideo: the value from this item will be put in an embedded youtube video Iframe. At default, the video will take up half the page on the left side. When a second video is placed next to it, the second video will position itself next to the first video on the right side.
 
 ### JSON examples for the standard content structure:
 
@@ -141,6 +144,69 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
 	"en": "Title"
 }
 ```
+
+* listItem:
+```json
+{
+	"type": "listItem",
+	"class": "optional: name of the class used to style this element here",
+	"onClick": "optional: call to the function that is called when the element is clicked here",
+	"nl": "Wat tekst in het Nederlands.",
+	"en": "Some text in English."
+}
+```
+
+* table:
+Below is an example of a table with actual data. The rowHeaders and rowData arrays can be extended with more objects making the table bigger with more data.
+```json
+{
+	"type": "table",
+	"class": "",
+	"onClick": "",
+	"rowHeaders": [
+		{
+			"nl": "Naam",
+			"en": "Name"
+		},
+		{
+			"nl": "Waarde",
+			"en": "Value"
+		}
+	],
+	"rowData": [
+		[
+			{
+				"nl": "E-mail:",
+				"en": "Email:"
+			},
+			{
+				"nl": "arthur@arthurvanstrien.nl",
+				"en": "arthur@arthurvanstrien.nl"
+			}
+					
+		],
+		[
+			{
+				"nl": "Linkedin:",
+				"en": "Linkedin:"
+			},
+			{
+				"nl": "https://www.linkedin.com/in/arthur-van-strien-2b7a06158/",
+				"en": "https://www.linkedin.com/in/arthur-van-strien-2b7a06158/"
+			}
+		]
+	]
+}
+```
+
+* youtubeVideo:
+```json
+{
+	"type": "youtubeVideo",
+	"id": "optional: name of the ID, not class for technical reason, used to style this element here",
+	"videoId": "The ID from the video, NOT the whole URL. The ID can be found in the URL behind v= at the end of the URL. For example: 92P-BQc-V2M"
+},
+
 
 
 ## JSON Field structure:
