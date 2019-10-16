@@ -33,6 +33,15 @@ This page has no custom javascript functions or files.
 			"nl": "Foto's Bewerken",
 			"en": "Edititing Photographs"
 		}
+	],
+	"content": [
+		{
+			"type": "paragraph",
+			"class": "",
+			"onClick": "",
+			"nl": "Een tekst in het Nederlands.",
+			"en": "Some text in English"
+		}
 	]
 }
 ```
