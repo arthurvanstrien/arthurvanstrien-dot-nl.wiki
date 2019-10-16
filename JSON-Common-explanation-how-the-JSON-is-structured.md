@@ -39,6 +39,27 @@ To make HTML from an object, the code needs to know what kind of HTML elements n
 * table: the value from this item will be put in table elements. This item can be used to make data comparison sheets. But when the header data is kept empty this element is also very suitable for displaying a small list like contact information.
 * youtubeVideo: the value from this item will be put in an embedded youtube video Iframe. At default, the video will take up half the page on the left side. When a second video is placed next to it, the second video will position itself next to the first video on the right side.
 
+### Styling elements from the content array:
+
+Every element in the content array has a default style. If the default style does not meet the wished results, a custom style can be added. This can be done is by putting the class name from the style sheet in the class value from the project object. The class name can be a custom class placed in any of the active CSS files. However, other pre-defined classes are available for some elements.
+
+Picture pre-defined classes:
+
+* shared-content-pictureWide
+A picture that spreads the whole width of the inner body.
+* shared-content-pictureHalfLeft
+A picture half the width of the inner body that positions itself to the left side.
+* shared-content-pictureHalfRight
+A picture half the width of the inner body that positions itself to the right side.
+* shared-content-pictureHalfLeftWrap
+A picture half the width of the inner body that positions itself to the left side. Different from the halfLeft is that the text wraps around this image.
+* shared-content-pictureHalfRightWrap
+A picture half the width of the inner body that positions itself to the right side. Different from the halfRight is that the text wraps around this image.
+* shared-content-pictureThirdLeftWrap
+A picture a third of the width from the inner body that positions itself to the left side. Different from the thirdLeft is that the text wraps around this image.
+* shared-content-pictureThirdRightWrap
+A picture a third of the width from the inner body that positions itself to the right side. Different from the thirdRight is that the text wraps around this image.
+
 ### JSON examples for the standard content structure:
 
 * div-parent:
