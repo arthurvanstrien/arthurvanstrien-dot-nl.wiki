@@ -5,17 +5,18 @@ This JSON file is not coupled to a page but contains the project data that is us
 
 ## JSON Fields documentation:
 
-* fields: an array of field-data where the HTML element is already present in the document. The array contains the following field-data:
-* - lang_projectsMenu-overview: Title from the project specification list.
-* - lang_projectsMenu-year: Element from the project specification list, contains the translations for the list entry: year.
-* - lang_projecstMenu-version: Element from the project specification list, contains the translations fro the list entry: version.
-* - lang_projectsMenu-category: Element from the project specification list, contains the translations for the list entry: category.
-* - lang_projectsMenu-programming-languages: Element from the project specification list, contains the translations for the list entry: Programming Languages.
-* - lang_projectsMenu-used-tools: Element from the project specification list, contains the translations for the list entry: Used Tools.
-* - lang_projectsMenu-motive: Element from the project specification list, contains the translations for the list entry: motive, aka why the project was made.
-* - lang_projectsMenu-version-control: Element from the project specification list, contains the translations for the list entry: Version Control.
-* - lang_projectsMenu-process-framework: Element from the project specification list, contains the translations for the list entry: Process Framework.
-* - lang_projectsMenu-build-by: Element from the project specification list, contains the translations for the list entry: Build By.
+* headers: an array of data where the HTML element is already present in the document. Specifically the headers from a project specification list. The array contains the following headers:
+* - overview: Title from the project specification list.
+* - year: Element from the project specification list, contains the translations for the list entry: year.
+* - version: Element from the project specification list, contains the translations fro the list entry: version.
+* - category: Element from the project specification list, contains the translations for the list entry: category.
+* - programmingLanguages: Element from the project specification list, contains the translations for the list entry: Programming Languages.
+* - tools: Element from the project specification list, contains the translations for the list entry: Used Tools.
+* - usedMaterials: Element from the project specification list, contains the translations for the list entry: Used Materials.
+* - motive: Element from the project specification list, contains the translations for the list entry: motive, aka why the project was made.
+* - versionControl: Element from the project specification list, contains the translations for the list entry: Version Control.
+* - processFramework: Element from the project specification list, contains the translations for the list entry: Process Framework.
+* - buildBy: Element from the project specification list, contains the translations for the list entry: Build By.
 
 * projects: an array of objects where every object is a project. The fields for the projects array and the project object contain the following data:
 * - projectId: The ID from the project generated with the project ID generator.
@@ -39,58 +40,63 @@ This JSON file is not coupled to a page but contains the project data that is us
 
 ```json
 {
-	"fields": [
+		"headers": {
+		"overview":
 		{
-			"name": "lang_projectsMenu-overview",
 			"nl": "Overzicht",
 			"en": "Summary"
 		},
+		"year":
 		{
-			"name": "lang_projectsMenu-year",
 			"nl": "Jaar:",
 			"en": "Year:"
 		},
+		"version":
 		{
-			"name": "lang_projectsMenu-version",
 			"nl": "Versie:",
 			"en": "Version:"
 		},
+		"category":
 		{
-			"name": "lang_projectsMenu-category",
 			"nl": "Categorie:",
 			"en": "Category:"
 		},
+		"programmingLanguages":
 		{
-			"name": "lang_projectsMenu-programming-languages",
 			"nl": "Programmeertalen:",
 			"en": "Programming languages:"
 		},
+		"tools":
 		{
-			"name": "lang_projectsMenu-used-tools",
 			"nl": "Gebruikte hulpmiddelen:",
 			"en": "Tools used:"
 		},
+		"usedMaterials":
 		{
-			"name": "lang_projectsMenu-motive",
+			"nl": "Gebruikte materialen:",
+			"en": "Materials used:"
+		},
+		"motive":
+		{
 			"nl": "Beweegreden:",
 			"en": "Why the project was made:"
 		},
+		"versionControl":
 		{
-			"name": "lang_projectMenu-version-control",
 			"nl": "Versiebeheer:",
 			"en": "Version control:"
 		},
+		"processFramework":
 		{
-			"name": "lang_projectsMenu-process-framework",
 			"nl": "Ontwikkelmethode:",
 			"en": "Process framework:"
 		},
+		"builtBy":
 		{
-			"name": "lang_projectsMenu-built-by",
 			"nl": "Dit project is gemaakt door:",
 			"en": "This project is build by:"
 		}
-	],
+	},
 	"projects": [
 		{
 			"projectId": "The ID of the project here, generated with the projectID generator.",
