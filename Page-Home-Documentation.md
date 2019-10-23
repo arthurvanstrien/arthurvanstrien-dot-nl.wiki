@@ -29,7 +29,7 @@ This page has no custom javascript functions or files.
 	},
 	"fields": [
 		{
-			"name": "lang_menuProjects",
+			"name": "lang_homeMenuProjects",
 			"nl": "De content van het HTML element in het Nederlands.",
 			"en": "The content of the HTML element in English."
 		}
